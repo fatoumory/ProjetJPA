@@ -9,6 +9,7 @@ Après un crash de son serveur, une boutique de location de DVD a perdu ses donn
 Le projet consiste à restaurer la base à partir de la dernière sauvegarde, à l'exploiter avec JPA,
 puis à proposer un nouveau modèle permettant de gérer plusieurs boutiques avec Spring Boot.
 
+
 ## Organisation du dépôt
 
 ### Partie I – Restauration et JPA standalone
@@ -25,6 +26,11 @@ puis à proposer un nouveau modèle permettant de gérer plusieurs boutiques ave
 |---|---|
 | `partie2/BoutiqueSpring` | Projet Spring Boot : nouveau modèle et mapping JPA (II-2, II-3) |
 | `partie2/schema_boutique_spring.png` | Schéma obtenu par reverse engineering dans MySQL Workbench (II-4) |
+
+### Dossier Rapport contenant le rapport complet du projet
+| Fichier / dossier | Contenu |
+|---|---|
+| `Rapport/Rapport_ProjetJPA_Fatou_Cisse_Ndong`|
 
 ## Exécution
 
