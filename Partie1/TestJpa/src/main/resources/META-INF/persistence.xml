@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+             version="3.2">
+
+    <persistence-unit name="TestJpaPU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+
+        <class>sn.edu.ept.Actor</class>
+        <class>sn.edu.ept.Address</class>
+        <class>sn.edu.ept.Category</class>
+        <class>sn.edu.ept.City</class>
+        <class>sn.edu.ept.Country</class>
+        <class>sn.edu.ept.Customer</class>
+        <class>sn.edu.ept.Film</class>
+        <class>sn.edu.ept.FilmActor</class>
+        <class>sn.edu.ept.FilmCategory</class>
+        <class>sn.edu.ept.FilmText</class>
+        <class>sn.edu.ept.Inventory</class>
+        <class>sn.edu.ept.Language</class>
+        <class>sn.edu.ept.Payment</class>
+        <class>sn.edu.ept.Rental</class>
+        <class>sn.edu.ept.Staff</class>
+        <class>sn.edu.ept.Store</class>
+        <exclude-unlisted-classes>true</exclude-unlisted-classes>
+
+        <properties>
+            <!-- Connexion JDBC MySQL -->
+            <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/stock?useSSL=false&amp;serverTimezone=UTC&amp;allowPublicKeyRetrieval=true"/>
+            <property name="jakarta.persistence.jdbc.user" value="root"/>
+            <property name="jakarta.persistence.jdbc.password" value="VOTRE_MOT_DE_PASSE"/>
+
+            <!-- Ne pas modifier la base restaurée -->
+            <property name="jakarta.persistence.schema-generation.database.action" value="none"/>
+
+            <property name="eclipselink.logging.level" value="WARNING"/>
+        </properties>
+    </persistence-unit>
+</persistence>
